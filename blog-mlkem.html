@@ -8,7 +8,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script" async></script>
     <style>
-    /* Customize the fade speed if you want to tweak it */
+        /* Customize the fade speed if you want to tweak it */
         ::view-transition-old(root),
         ::view-transition-new(root) {
             animation-duration: 0.3s;
@@ -60,36 +60,40 @@
                 This work was presented across two technical seminars. The first covers X3DH &mdash; the classical key agreement protocol &mdash; and the second builds on its weaknesses to motivate ML-KEM.
             </p>
             <div class="space-y-3 pt-2">
+                
                 <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div class="text-sm">
                         <p class="font-bold text-slate-900">Brief Report on the following Topic - Exploring Module Lattice Based Key Encapsulation Mechanism</p>
                         <p class="text-slate-500 text-xs mt-0.5"><span class="italic font-medium">Covers:</span> This gives a short overview of the ML-KEM algorithm, easy for a quick introduction. I have changed some notations in report to avoid plagiarism.</p>
                     </div>
-                    <a href="#" class="flex items-center gap-1 text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-full transition-colors whitespace-nowrap self-start sm:self-center">
+                    <a href="documents/mlkem/report.pdf" target="_blank" class="flex items-center gap-1 text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-full transition-colors whitespace-nowrap self-start sm:self-center">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
                         report.pdf <span class="text-slate-400 font-normal text-[10px]"></span>
                     </a>
                 </div>
+
                 <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div class="text-sm">
                         <p class="font-bold text-slate-900">Presentation 1 &mdash; The Extended Triple Diffie-Hellman (X3DH) Key Agreement Protocol</p>
                         <p class="text-slate-500 text-xs mt-0.5"><span class="italic font-medium">Covers:</span> X3DH protocol, elliptic curve key exchange, publishing keys, sending & receiving the initial message, and the problem of post-quantum security.</p>
                     </div>
-                    <a href="#" class="flex items-center gap-1 text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-full transition-colors whitespace-nowrap self-start sm:self-center">
+                    <a href="documents/mlkem/slides-1.pdf" target="_blank" class="flex items-center gap-1 text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-full transition-colors whitespace-nowrap self-start sm:self-center">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
                         slides-1.pdf <span class="text-slate-400 font-normal text-[10px]"></span>
                     </a>
                 </div>
+
                 <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div class="text-sm">
                         <p class="font-bold text-slate-900">Presentation 2 &mdash; Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203)</p>
                         <p class="text-slate-500 text-xs mt-0.5"><span class="italic font-medium">Covers:</span> Recap of X3DH, Shor's attack on elliptic curves, Learning With Errors, Kyber-PKE, FO Transform, and the full ML-KEM construction.</p>
                     </div>
-                    <a href="#" class="flex items-center gap-1 text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-full transition-colors whitespace-nowrap self-start sm:self-center">
+                    <a href="documents/mlkem/slides-2.pdf" target="_blank" class="flex items-center gap-1 text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-full transition-colors whitespace-nowrap self-start sm:self-center">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
                         slides-2.pdf <span class="text-slate-400 font-normal text-[10px]"></span>
                     </a>
                 </div>
+
             </div>
         </section>
 
@@ -101,7 +105,7 @@
                 <p>The <strong>Extended Triple Diffie-Hellman (X3DH)</strong> protocol is a key agreement scheme designed by Signal. It solves a very specific problem: how do two people establish a shared secret key when one of them is offline? Think of it as the handshake that happens before your first encrypted message on Signal or WhatsApp.</p>
                 <p>X3DH works beautifully. Bob publishes a bundle of public keys to a server &mdash; his identity key, a signed pre-key, and a set of one-time pre-keys. When Alice wants to message Bob (even if he's offline), she fetches this bundle, performs three (or four) Diffie-Hellman computations, and derives a shared secret:</p>
                 
-                <div class="bg-white border border-slate-200 rounded-xl p-4 my-4 overflow-x-auto text-sm shadow-xs">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 my-4 overflow-x-auto text-sm shadow-xs">
                     $$DH_1 = DH(IK_A, SPK_B)$$
                     $$DH_2 = DH(EK_A, IK_B)$$
                     $$DH_3 = DH(EK_A, SPK_B)$$
@@ -112,7 +116,7 @@
                 <p>It's elegant. It provides mutual authentication, forward secrecy, and works asynchronously.</p>
                 <p><strong>But there's a problem.</strong> X3DH is built on elliptic curves &mdash; specifically Curve25519. And elliptic curve cryptography is built on the Elliptic Curve Discrete Logarithm Problem (ECDLP). Every key in the protocol is generated as:</p>
                 
-                <div class="bg-white border border-slate-200 rounded-xl p-4 my-4 overflow-x-auto text-sm shadow-xs text-center">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 my-4 overflow-x-auto text-sm shadow-xs text-center">
                     $$A = a \cdot G$$
                 </div>
 
@@ -127,19 +131,19 @@
                 <p>Classical attacks on ECDLP are step-by-step brute force approaches. They take an astronomically long time. But quantum computers leverage <strong>superposition, interference, and entanglement</strong> to process information in fundamentally different ways.</p>
                 <p>Shor's algorithm constructs a 2D function to evaluate the relationship between the base point and the public key:</p>
                 
-                <div class="bg-white border border-slate-200 rounded-xl p-4 my-4 overflow-x-auto text-sm shadow-xs text-center">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 my-4 overflow-x-auto text-sm shadow-xs text-center">
                     $$f(x,y) = x \cdot G + y \cdot EK$$
                 </div>
 
                 <p>Since \(EK = a \cdot G\), this simplifies to:</p>
                 
-                <div class="bg-white border border-slate-200 rounded-xl p-4 my-4 overflow-x-auto text-sm shadow-xs text-center">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 my-4 overflow-x-auto text-sm shadow-xs text-center">
                     $$f(x,y) = (x + y \cdot a) \cdot G$$
                 </div>
 
                 <p>Using quantum period-finding, Shor's algorithm identifies two quantum states \((x_1, y_1)\) and \((x_2, y_2)\) that map to the same point on the curve:</p>
                 
-                <div class="bg-white border border-slate-200 rounded-xl p-5 my-4 overflow-x-auto text-xs sm:text-sm shadow-xs space-y-2">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-5 my-4 overflow-x-auto text-xs sm:text-sm shadow-xs space-y-2">
                     $$(x_1 + y_1 \cdot a) \cdot G = (x_2 + y_2 \cdot a) \cdot G$$
                     $$x_1 - x_2 \equiv a \cdot (y_2 - y_1) \pmod q$$
                     $$a \equiv (x_1 - x_2)(y_2 - y_1)^{-1} \pmod q$$
@@ -159,7 +163,7 @@
                 <div class="space-y-2">
                     <h3 class="text-lg font-bold text-slate-900">Lattices</h3>
                     <p>A lattice \(\mathcal{L}\) is a regularly spaced grid of points in \(n\)-dimensional space. Given linearly independent basis vectors \(b_1, b_2, \dots, b_n \in \mathbb{R}^n\), the lattice is:</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 my-2 overflow-x-auto text-sm shadow-xs text-center">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 my-2 overflow-x-auto text-sm shadow-xs text-center">
                         $$\mathcal{L} = \{v_1b_1 + v_2b_2 + \dots + v_nb_n \mid v_i \in \mathbb{Z}\}$$
                     </div>
                     <p class="text-slate-600">Think of a coordinate grid, but skewed and stretched into higher dimensions. The cryptographic hardness comes from two NP-hard problems:</p>
@@ -174,25 +178,25 @@
                     <h3 class="text-lg font-bold text-slate-900">Learning With Errors (LWE)</h3>
                     <p>Oded Regev introduced LWE in 2005, and it gave us a clean way to build cryptography on lattice hardness.</p>
                     <p><strong>Without errors, the problem is trivial.</strong> Suppose we have a secret vector \([x, y, z, w]\) and a system of linear equations:</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
                         $$a_{1}x + b_{1}y + c_{1}z + d_{1}w = e_{1}$$
                         $$a_{2}x + b_{2}y + c_{2}z + d_{2}w = e_{2}$$
                         $$\vdots$$
                     </div>
                     <p>This is solvable with Gaussian elimination or matrix inversion. Nothing hard here.</p>
                     <p><strong>With errors, everything changes.</strong> We introduce small noise terms \(\epsilon_i\):</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
                         $$a_{1}x + b_{1}y + c_{1}z + d_{1}w = e_{1} + \epsilon_{1}$$
                         $$a_{2}x + b_{2}y + c_{2}z + d_{2}w = e_{2} + \epsilon_{2}$$
                     </div>
                     <p>Now the system is <em>slightly wrong</em> in every equation. You can't solve it with linear algebra anymore because the equations don't form a consistent system. And that slight wrongness is enough to make the problem as hard as worst-case lattice problems.</p>
                     <p>In matrix form: given \(A \in \mathbb{Z}_q^{m \times n}\), secret \(s \in \mathbb{Z}_q^n\), and small error \(e\), compute:</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
                         $$t = As + e \pmod q$$
                     </div>
                     <p>Publish \((A, t)\). The challenge: recover \(s\). This is the LWE problem.</p>
                     <p><strong>To hide a secret bit, we encode it as:</strong></p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 overflow-x-auto text-sm shadow-xs text-center">
                         $$\text{secret bit} = \begin{cases} 0 & \text{to send } \mathbf{0} \\ \lfloor q/2 \rfloor & \text{to send } \mathbf{1} \end{cases}$$
                     </div>
                     <p>The gap between \(0\) and \(q/2\) is large enough that even after the accumulated noise, a legitimate recipient can round to the correct value. But an attacker &mdash; who doesn't know the secret &mdash; sees only noise-corrupted values and can't distinguish 0 from 1.</p>
@@ -213,7 +217,7 @@
                     <li><strong>Fujisaki-Okamoto (FO) Transform</strong> &mdash; Upgrades CPA security to CCA security.</li>
                 </ol>
                 <p>Everything in ML-KEM is based on:</p>
-                <div class="bg-white border border-slate-200 rounded-xl p-4 text-sm shadow-xs text-center">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 text-sm shadow-xs text-center">
                     $$t = As + e$$
                 </div>
                 <p>where \(A \in \mathbb{R}_q^{k \times k}, s \in \mathbb{R}_q^k, e \in \mathbb{R}_q^k\).</p>
@@ -242,7 +246,7 @@
                         <li>Obtain public key \((\rho, t)\) and recompute \(A = \text{expand}(\rho)\).</li>
                         <li>Sample \(r \in \mathbb{R}_q^k, e_1 \in \mathbb{R}_q^k, e_2 \in \mathbb{R}_q\) using a <strong>Centered Binomial Distribution</strong> (cheap to sample, produces small values).</li>
                         <li>Compute:
-                            <div class="bg-white border border-slate-200 rounded-xl p-4 my-2 text-center text-slate-900">
+                            <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 my-2 text-center text-slate-900">
                                 $$u = A^T r + e_1$$
                                 $$v = t^T r + e_2 + \lfloor q/2 \rfloor m$$
                             </div>
@@ -255,17 +259,17 @@
                 <div>
                     <h3 class="text-lg font-bold text-slate-900 mb-2">Decryption</h3>
                     <p class="mb-2">Compute:</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 text-center text-slate-900 shadow-xs">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 text-center text-slate-900 shadow-xs">
                         $$m = \text{Round}_q(v - s^T u)$$
                     </div>
                     <p class="mt-4 font-semibold text-slate-900">Why does this work? Expanding:</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 overflow-x-auto text-xs sm:text-sm shadow-xs space-y-1">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 overflow-x-auto text-xs sm:text-sm shadow-xs space-y-1">
                         $$v - s^T u = (As + e)^T r + e_2 + \lfloor q/2 \rfloor m - s^T (A^T r + e_1)$$
                         $$= \lfloor q/2 \rfloor m + \underbrace{(e^T r + e_2 - s^T e_1)}_{\text{small noise}}$$
                     </div>
                     <p class="mt-4">The leftover noise is all products and sums of small quantities. As long as total noise stays below \(q/4\), rounding recovers \(m\) perfectly. Parameters are chosen so decryption failure probability is negligibly small (\(< 2^{-139}\)).</p>
                     <p class="mt-2">The result after subtracting the known quantities:</p>
-                    <div class="bg-white border border-slate-200 rounded-xl p-4 text-center text-slate-900 shadow-xs">
+                    <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 text-center text-slate-900 shadow-xs">
                         $$\text{result} = \begin{cases} \text{Near 0} & \text{bit was } \mathbf{0} \\ \text{Near } \lfloor q/2 \rfloor & \text{bit was } \mathbf{1} \end{cases}$$
                     </div>
                     <p class="mt-2 text-slate-600">The noise hides the data from attackers, but the legitimate recipient can decode it.</p>
@@ -284,7 +288,7 @@
                     <li><strong>During encapsulation:</strong> Randomness is <strong>derived deterministically</strong> from the message and public key. Hash \(m\) with encapsulation key \(ek\) to produce both shared secret \(K\) and random seed \(R\). The polynomials \(r, e_1, e_2\) are derived from \(R\).</li>
                     <li><strong>During decapsulation:</strong> After decrypting to get \(m'\), <strong>re-encrypt</strong> \(m'\) using the same deterministic process and check whether ciphertext \(c'\) matches received ciphertext \(c\).</li>
                 </ul>
-                <div class="bg-white border border-slate-200 rounded-xl p-4 text-center text-slate-900 shadow-xs">
+                <div class="bg-white border-l-4 border-indigo-500 rounded-r-xl p-4 text-center text-slate-900 shadow-xs">
                     $$\text{output} = \begin{cases} K' & \text{if } c = c' \\ \bar{K} & \text{if } c \neq c' \end{cases}$$
                 </div>
                 <p class="text-slate-600">If the ciphertext was tampered with, re-encryption produces a different result, and a random dummy key \(\bar{K}\) is returned. The attacker learns nothing &mdash; not even whether manipulation was detected.</p>
